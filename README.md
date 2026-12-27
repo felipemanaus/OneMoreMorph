@@ -1,12 +1,14 @@
 # One More Morph
 
-One More Morph uses a genetic algorithm to evolve a four-second loop from one Daft Punk track into the opening loop of another. The interactive player lets you compare six recorded transitions and follow each morph on an animated pixel-art stage.
+I'm a huge Daft Punk fan, and I wanted to see if I could hear the exact moment one loop starts to sound like another. If you start with **End of Line** and gradually change the notes and rhythm, when do you start hearing **Derezzed**?
 
-Developed for the first practical assignment in DCC831, Generative AI for Music.
+One More Morph is my personal project to explore that question. I used a genetic algorithm to evolve short MIDI loops, then built a pixel-art stage inspired by Daft Punk's live shows. The two decks on the pyramid show where the music starts and where it's headed.
 
-## Listen locally
+## Listen to the transitions
 
-Open [index.html](index.html) in a browser. Choose a track pair and a mutation rate, then press **Play**. Use **Previous** and **Next** to cycle through all six recordings. The player runs directly from the project folder with no installation required.
+Open [index.html](index.html) in your browser and press **Play**. The player runs locally with no installation required.
+
+Try the same pair at mutation rates **0.1** and **0.8**. Listen for which parts of the original rhythm stick around and when the next track becomes recognizable. **Previous** and **Next** cycle through all six recordings.
 
 | Source → Target | Mutation rates | Recordings and plots |
 | --- | --- | --- |
@@ -61,10 +63,10 @@ npm test
 
 Playwright checks all six recordings, playback and seeking, playlist navigation, responsive layouts, error recovery and the stage animation loop.
 
-## Academic disclosure
+## Behind the project
 
-Under the course guidelines, the original project authors used Google Gemini for research and project organization. Its contributions included literature search prompts for MusicBlox, TraSe, and the model by Komarov et al., discussion of the checkpoint trajectory, suggestions for modular fitness and mutation functions, plot formatting and editorial review of the ISMIR paper.
+One More Morph started as a university assignment for DCC831, Generative AI for Music. I kept working on it as a personal project and added the stage so you can listen to the experiments and watch the transition unfold.
 
-The authors wrote the final paper and abstract, integrated the original algorithm, conducted the experiments and chose the musical material. The original disclosure states that AI did not generate the full implementation or write the final abstract. [Original Gemini conversation](https://share.gemini.google/lJ7ay2NE6Jas)
+For the original coursework, we used Google Gemini to help with literature searches, algorithm design discussions, suggestions for fitness and mutation functions, plot formatting and paper editing. We chose the music, integrated the algorithm, ran the experiments and wrote the final paper and abstract. [Original Gemini conversation](https://share.gemini.google/lJ7ay2NE6Jas)
 
-Codex assisted with the subsequent web player, stage adaptation, browser tests, English translation and repository organization.
+I used Codex to help adapt the stage prototype, build and test the player, translate the project into English and organize the repository.
