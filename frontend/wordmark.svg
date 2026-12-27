@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 106 9" shape-rendering="crispEdges">
+  <defs>
+    <path id="O" fill-rule="evenodd" d="M1 0h5v1h1v7H6v1H1V8H0V1h1zm1 2v5h3V2z"/>
+    <path id="N" d="M0 0h2v2h1v1h1v1h1V0h2v9H5V7H4V6H3V5H2v4H0z"/>
+    <path id="E" d="M0 0h6v2H2v1.5h3v2H2V7h4v2H0z"/>
+    <path id="M" d="M0 0h2v1h1v1h1v1h1V2h1V1h1V0h2v9H7V4H6v1H5v1H4V5H3V4H2v5H0z"/>
+    <path id="R" fill-rule="evenodd" d="M0 0h6v1h1v4H6v1H5v1h1v1h1v1H4V7H3V6H2v3H0zm2 2v2h3V2z"/>
+    <path id="P" fill-rule="evenodd" d="M0 0h6v1h1v4H6v1H2v3H0zm2 2v2h3V2z"/>
+    <path id="H" d="M0 0h2v3.5h3V0h2v9H5V5.5H2V9H0z"/>
+  </defs>
+  <g fill="#f3ecfa">
+    <use href="#O"/><use href="#N" x="8"/><use href="#E" x="16"/>
+    <use href="#M" x="27"/><use href="#O" x="37"/><use href="#R" x="45"/><use href="#E" x="53"/>
+  </g>
+  <g fill="#ffbd63">
+    <use href="#M" x="64"/><use href="#O" x="74"/><use href="#R" x="82"/><use href="#P" x="90"/><use href="#H" x="98"/>
+  </g>
+</svg>

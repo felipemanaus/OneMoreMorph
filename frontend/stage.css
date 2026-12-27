@@ -1,0 +1,186 @@
+.stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 480/320;
+  overflow: hidden;
+  background: #100923;
+  outline: 1px solid #433655;
+  container-type: inline-size;
+  box-shadow: 0 18px 70px #0009;
+  isolation: isolate;
+}
+
+.stage canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+  display: block;
+}
+
+/* The tracks are part of the two illuminated faces of the pyramid. */
+.desk {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  font-size: 1.3cqw;
+}
+
+.deck {
+  position: absolute;
+  top: 63.7%;
+  width: 18.1%;
+  height: 11.9%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: .18em;
+  padding: 0.6% 1%;
+  min-width: 0;
+  background: linear-gradient(110deg,#121525ec,#152639d9);
+  border: 1px solid #ffc36e;
+  box-shadow: 0 0 6px #ffc36e66;
+  overflow: hidden;
+}
+
+.deck-a {
+  left: 30.3%;
+  transform: skewY(18deg);
+  transform-origin: center center;
+}
+
+.deck-b {
+  right: 30.3%;
+  transform: skewY(-18deg);
+  transform-origin: center center;
+  border-color: #9ce7f0;
+  text-align: right;
+  align-items: flex-end;
+  background: linear-gradient(110deg,#24192ede,#151525eb);
+}
+
+.status {
+  font-size: .55em;
+  color: #efc48f;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.deck-b .status {
+  color: #9dd6d3;
+}
+
+.track {
+  font-size: 1.05em;
+  font-weight: 700;
+  color: #ffe1a0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+  line-height: 1.1;
+}
+
+.deck-b .track {
+  color: #a9fff0;
+}
+
+.artist {
+  font-size: .72em;
+  color: #cfdae9;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 100%;
+}
+
+.meter {
+  display: flex;
+  align-items: flex-end;
+  gap: 1px;
+  height: 20%;
+  min-height: 3px;
+  width: 99%;
+  margin-top: 1px;
+}
+
+.deck-b .meter {
+  flex-direction: row-reverse;
+}
+
+.meter i {
+  flex: 1;
+  background: #ffbd63;
+  height: 20%;
+  min-width: 1px;
+  opacity: .8;
+  box-shadow: 0 0 5px #8ef9eb33;
+}
+
+.deck-b .meter i {
+  background: #9ce7f0;
+}
+
+.mix {
+  position: absolute;
+  top: 56.1%;
+  left: 42%;
+  width: 16%;
+  height: 4.4%;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 .2em;
+  padding: 0 0.7%;
+  background: #12111de8;
+  border: 1px solid #69878a;
+  box-shadow: 0 0 5px #89fde958;
+}
+
+.mix b {
+  font-size: .65em;
+  color: #ddf4eb;
+  letter-spacing: .1em;
+  white-space: nowrap;
+}
+
+.mix .percent {
+  font-size: .7em;
+  color: #a9f5df;
+  font-weight: 700;
+}
+
+.progress {
+  width: 100%;
+  height: 3px;
+  background: #252237;
+  overflow: hidden;
+}
+
+.progress span {
+  display: block;
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg,#8ef9eb,#bda5ee,#f2aee3);
+}
+
+@container (max-width: 700px) {
+  .desk { font-size: 1.55cqw; }
+  .deck { gap: .08em; padding-block: 0; }
+  .mix { line-height: 1; }
+  .progress { height: 2px; }
+  .meter i { min-width: 0; }
+}
+
+@container (max-width: 500px) {
+  .desk { font-size: 1.78cqw; line-height: 1; }
+  .deck { padding-inline: .65%; gap: 0; }
+  .meter { height: 13%; min-height: 2px; }
+  .mix { padding-inline: .4%; }
+  .progress { height: 1px; }
+}

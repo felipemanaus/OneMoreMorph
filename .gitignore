@@ -1,0 +1,12 @@
+node_modules/
+test-results/
+playwright-report/
+
+# Python environments and local experiment outputs
+.venv/
+__pycache__/
+*.py[cod]
+/transition.mid
+/transition.wav
+/convergence.pdf
+/convergence.png
